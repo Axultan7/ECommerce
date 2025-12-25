@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(docker-compose up:*)",
+      "Bash(docker ps:*)",
+      "Bash(gradle wrapper:*)",
+      "Bash(dir /s /b)",
+      "Bash(xargs ls:*)",
+      "Bash(grep:*)",
+      "Bash(npm install)",
+      "Bash(./gradlew bootRun)",
+      "Bash(cmd.exe /c \"gradlew.bat bootRun\")",
+      "Bash(cat:*)",
+      "Bash(curl:*)",
+      "Bash(powershell.exe:*)",
+      "Bash(docker exec:*)",
+      "Bash(docker run:*)",
+      "Bash(docker-compose down:*)",
+      "Bash(findstr:*)",
+      "Bash(npm run build:*)",
+      "Bash(./gradlew build:*)",
+      "Bash(npm run lint)",
+      "Bash(ls:*)",
+      "Bash(cmd.exe /c \"gradlew.bat build --no-daemon\")",
+      "Bash(npm run dev:*)",
+      "Bash(netstat:*)",
+      "Bash(taskkill:*)",
+      "Bash(cmd.exe /c \"taskkill /F /PID 5268\")",
+      "Bash(cmd.exe /c \"taskkill /F /PID 25056\")",
+      "Bash(cmd.exe /c \"gradlew.bat build --no-daemon -x test\")",
+      "Bash(cmd.exe /c \"cd /d D:\\\\ECommerce\\\\shop && gradlew.bat build --no-daemon -x test\")",
+      "Bash(cmd.exe /c \"cd /d D:\\\\ECommerce\\\\frontend && npm run dev\")",
+      "Bash(timeout:*)",
+      "Bash(cmd.exe /c \"ping -n 3 127.0.0.1 >nul && type C:\\\\Users\\\\aksul\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--ECommerce\\\\tasks\\\\b79cefc.output\")",
+      "Bash(tasklist:*)",
+      "Bash(cmd.exe /c \"tasklist /FI \"\"PID eq 5268\"\"\")",
+      "Bash(cmd.exe /c \"taskkill /F /PID 22832\")",
+      "Bash(cd:*)"
+    ]
+  }
+}
